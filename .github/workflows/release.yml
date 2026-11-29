@@ -16,6 +16,7 @@ jobs:
         run: |
           mkdir -p token_extractor
           cp token_extractor.py token_extractor/
+          cp enable_lan.py token_extractor/
           cp requirements.txt token_extractor/
           zip token_extractor.zip -r token_extractor
           rm -rf token_extractor

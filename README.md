@@ -61,6 +61,19 @@ pip3 install -r requirements.txt
 python3 token_extractor.py
 ```
 
+## Enable LAN control
+
+Some devices (for example gateways) ship with LAN control switched off, so local integrations
+such as Home Assistant cannot reach them even with the right token. `enable_lan.py` turns it on
+through the cloud, with the same login as `token_extractor.py`:
+
+```bash
+python3 enable_lan.py --did <device ID> --country <server>
+```
+
+Take the device ID and server region from the output of `token_extractor.py`. Add `--disable` to
+switch LAN control off again.
+
 ## Troubleshooting
 
 If you have problems with using this tool try following solutions:
